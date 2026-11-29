@@ -1,4 +1,4 @@
-let salary: number = 3000;
+let salary: number = 30000;
 
 console.log("Old Salary:", salary);
 
